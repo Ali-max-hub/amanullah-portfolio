@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>Amanullah Rahu | Portfolio</title>
+    <!-- Font Awesome 6 -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,600;14..32,700;14..32,800&display=swap" rel="stylesheet">
+    <!-- AOS Animation Library -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/png" href="https://img.icons8.com/fluency/48/laptop-coding.png">
+</head>
+<body class="light-mode">
+
+    <!-- Loading Overlay -->
+    <div class="loading-overlay" id="loadingOverlay">
+        <div class="loader-content">
+            <div class="spinner"></div>
+            <div class="motivation-text" id="motivationText">"Code. Create. Conquer."</div>
+            <div class="loading-bar">
+                <div class="loading-progress"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Floating Particles Background -->
+    <div class="particles" id="particles"></div>
+
+    <!-- Main Content -->
+    <div class="main-content" id="mainContent">
+        
+        <!-- Header Section -->
+        <header>
+            <div class="container header-container">
+                <div class="logo">
+                    <i class="fas fa-laptop-code"></i>
+                    <span>Amanullah<span class="dot">.</span></span>
+                </div>
+                <nav>
+                    <a href="#home">Home</a>
+                    <a href="#skills">Skills</a>
+                    <a href="#certifications">Certifications</a>
+                    <a href="#achievements">Achievements</a>
+                    <a href="#contact">Contact</a>
+                </nav>
+                <div class="header-actions">
+                    <button class="theme-toggle" id="themeToggle">
+                        <i class="fas fa-sun"></i>
+                        <i class="fas fa-moon" style="display: none;"></i>
+                    </button>
+                    <div class="menu-toggle">
+                        <i class="fas fa-bars"></i>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <!-- Hero Section -->
+        <section id="home" class="hero">
+            <div class="container hero-container">
+                <div class="hero-left" data-aos="fade-right" data-aos-duration="1000">
+                    <div class="greeting">
+                        <span class="wave-hand">👋</span> Hello, I'm
+                    </div>
+                    <h1 class="animated-name">
+                        Amanullah <span class="typed-text"></span><span class="cursor">|</span>
+                    </h1>
+                    <p class="brief">Computer Systems Student @ Sindh Agricultural University Tando Jam | Passionate Developer, Cybersecurity Enthusiast & Problem Solver</p>
+                    <div class="button-group">
+                        <a href="#" class="cv-btn" id="downloadCVBtn">
+                            <i class="fas fa-download"></i> Download CV
+                        </a>
+                        <a href="#contact" class="contact-btn">
+                            <i class="fas fa-paper-plane"></i> Contact Me
+                        </a>
+                    </div>
+                </div>
+                <div class="hero-right" data-aos="fade-left" data-aos-duration="1000" data-aos-delay="200">
+                    <div class="profile-wrapper">
+                        <div class="profile-glow"></div>
+                        <img src="Hero.png" alt="Amanullah Rahu" class="profile-img" onerror="this.src='https://placehold.co/400x500/7c3aed/white?text=Amanullah+Rahu'">
+                        <div class="status-badge">
+                            <span class="status-dot"></span> Available for work
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Circular Progress Section -->
+        <section id="skills" class="skills-section">
+            <div class="container">
+                <h2 class="section-title" data-aos="fade-up">Technical <span class="highlight">Proficiency</span></h2>
+                <div class="skills-grid">
+                    <div class="skill-card" data-aos="flip-left" data-aos-delay="100">
+                        <div class="circular-progress" data-percent="90">
+                            <div class="progress-circle">
+                                <span class="percent-value">0%</span>
+                            </div>
+                        </div>
+                        <h3>Web Development</h3>
+                        <div class="skill-icon"><i class="fab fa-html5"></i> <i class="fab fa-css3-alt"></i> <i class="fab fa-js"></i></div>
+                    </div>
+                    <div class="skill-card" data-aos="flip-left" data-aos-delay="200">
+                        <div class="circular-progress" data-percent="80">
+                            <div class="progress-circle">
+                                <span class="percent-value">0%</span>
+                            </div>
+                        </div>
+                        <h3>Networking</h3>
+                        <div class="skill-icon"><i class="fas fa-network-wired"></i> <i class="fas fa-server"></i></div>
+                    </div>
+                    <div class="skill-card" data-aos="flip-left" data-aos-delay="300">
+                        <div class="circular-progress" data-percent="100">
+                            <div class="progress-circle">
+                                <span class="percent-value">0%</span>
+                            </div>
+                        </div>
+                        <h3>Cyber Security</h3>
+                        <div class="skill-icon"><i class="fas fa-shield-alt"></i> <i class="fas fa-lock"></i></div>
+                    </div>
+                    <div class="skill-card" data-aos="flip-left" data-aos-delay="400">
+                        <div class="circular-progress" data-percent="100">
+                            <div class="progress-circle">
+                                <span class="percent-value">0%</span>
+                            </div>
+                        </div>
+                        <h3>Problem Solving</h3>
+                        <div class="skill-icon"><i class="fas fa-brain"></i> <i class="fas fa-puzzle-piece"></i></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Social Media Links -->
+        <section class="social-section">
+            <div class="container">
+                <h2 class="section-title" data-aos="fade-up">Connect <span class="highlight">With Me</span></h2>
+                <div class="social-icons">
+                    <a href="https://www.linkedin.com/in/amanullah-rahu-1a2a083b0" target="_blank" class="social-link linkedin" data-aos="zoom-in" data-aos-delay="100"><i class="fab fa-linkedin-in"></i><span>LinkedIn</span></a>
+                    <a href="https://www.facebook.com/share/1H7DGL3RPZ/" target="_blank" class="social-link facebook" data-aos="zoom-in" data-aos-delay="200"><i class="fab fa-facebook-f"></i><span>Facebook</span></a>
+                    <a href="https://github.com/Ali-max-hub" target="_blank" class="social-link github" data-aos="zoom-in" data-aos-delay="300"><i class="fab fa-github"></i><span>GitHub</span></a>
+                    <a href="https://www.credly.com/users/amanullah-sikandar" target="_blank" class="social-link credly" data-aos="zoom-in" data-aos-delay="400"><i class="fab fa-credly"></i><span>Credly</span></a>
+                    <a href="https://www.coursera.org/user/1c56d018a5f4432d6b19c1e4b9050e58" target="_blank" class="social-link coursera" data-aos="zoom-in" data-aos-delay="500"><i class="fab fa-coursera"></i><span>Coursera</span></a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Certifications Section -->
+        <section id="certifications" class="certs-section">
+            <div class="container">
+                <h2 class="section-title" data-aos="fade-up">Verified <span class="highlight">Certifications</span></h2>
+                <div class="certs-grid" id="certsGrid">
+                    
+                    <div class="cert-card" data-aos="flip-up" data-aos-delay="100">
+                        <div class="cert-image-wrapper">
+                            <img src="cert1.jpeg" alt="Web Development" class="cert-img" onerror="this.src='https://placehold.co/300x160/7c3aed/white?text=Web+Development'">
+                            <div class="cert-overlay">
+                                <i class="fas fa-search-plus"></i>
+                            </div>
+                        </div>
+                        <div class="verified-badge"><i class="fas fa-check-circle"></i> VERIFIED</div>
+                        <h4>Google Agile Essentials</h4>
+                        <a href="#" class="verify-link" target="_blank">Verify Certificate <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                    
+                    <div class="cert-card" data-aos="flip-up" data-aos-delay="150">
+                        <div class="cert-image-wrapper">
+                            <img src="cert2.jpeg" alt="Networking" class="cert-img" onerror="this.src='https://placehold.co/300x160/3b82f6/white?text=Networking'">
+                            <div class="cert-overlay"><i class="fas fa-search-plus"></i></div>
+                        </div>
+                        <div class="verified-badge"><i class="fas fa-check-circle"></i> VERIFIED</div>
+                        <h4>Computer Hardware Basic</h4>
+                        <a href="#" class="verify-link" target="_blank">Verify Certificate <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                    
+                    <div class="cert-card" data-aos="flip-up" data-aos-delay="200">
+                        <div class="cert-image-wrapper">
+                            <img src="cert3.jpeg" alt="Cybersecurity" class="cert-img" onerror="this.src='https://placehold.co/300x160/10b981/white?text=Cybersecurity'">
+                            <div class="cert-overlay"><i class="fas fa-search-plus"></i></div>
+                        </div>
+                        <div class="verified-badge"><i class="fas fa-check-circle"></i> VERIFIED</div>
+                        <h4>Foundation of Cybersecurity</h4>
+                        <a href="#" class="verify-link" target="_blank">Verify Certificate <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                    
+                    <div class="cert-card" data-aos="flip-up" data-aos-delay="250">
+                        <div class="cert-image-wrapper">
+                            <img src="cert4.jpeg" alt="Python" class="cert-img" onerror="this.src='https://placehold.co/300x160/ef4444/white?text=Python'">
+                            <div class="cert-overlay"><i class="fas fa-search-plus"></i></div>
+                        </div>
+                        <div class="verified-badge"><i class="fas fa-check-circle"></i> VERIFIED</div>
+                        <h4>Google AI Assentials</h4>
+                        <a href="#" class="verify-link" target="_blank">Verify Certificate <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                    
+                    <div class="cert-card" data-aos="flip-up" data-aos-delay="300">
+                        <div class="cert-image-wrapper">
+                            <img src="cert5.jpeg" alt="Ethical Hacking" class="cert-img" onerror="this.src='https://placehold.co/300x160/f59e0b/white?text=Ethical+Hacking'">
+                            <div class="cert-overlay"><i class="fas fa-search-plus"></i></div>
+                        </div>
+                        <div class="verified-badge"><i class="fas fa-check-circle"></i> VERIFIED</div>
+                        <h4>Introduction to Cybersecurity</h4>
+                        <a href="#" class="verify-link" target="_blank">Verify Certificate <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                    
+                    <div class="cert-card" data-aos="flip-up" data-aos-delay="350">
+                        <div class="cert-image-wrapper">
+                            <img src="cert6.jpeg" alt="Cloud Computing" class="cert-img" onerror="this.src='https://placehold.co/300x160/06b6d4/white?text=Cloud+Computing'">
+                            <div class="cert-overlay"><i class="fas fa-search-plus"></i></div>
+                        </div>
+                        <div class="verified-badge"><i class="fas fa-check-circle"></i> VERIFIED</div>
+                        <h4>Google Prompting Assentials</h4>
+                        <a href="#" class="verify-link" target="_blank">Verify Certificate <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                    
+                    <div class="cert-card" data-aos="flip-up" data-aos-delay="400">
+                        <div class="cert-image-wrapper">
+                            <img src="cert7.jpeg" alt="Advanced Networking" class="cert-img" onerror="this.src='https://placehold.co/300x160/8b5cf6/white?text=Advanced+Networking'">
+                            <div class="cert-overlay"><i class="fas fa-search-plus"></i></div>
+                        </div>
+                        <div class="verified-badge"><i class="fas fa-check-circle"></i> VERIFIED</div>
+                        <h4>Python Essentials-1</h4>
+                        <a href="#" class="verify-link" target="_blank">Verify Certificate <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                    
+                </div>
+            </div>
+        </section>
+
+        <!-- Achievements Section -->
+        <section id="achievements" class="achievements-section">
+            <div class="container">
+                <h2 class="section-title" data-aos="fade-up">Key <span class="highlight">Achievements</span></h2>
+                <div class="achievements-scroll-wrapper">
+                    <div class="achievements-track" id="achievementsTrack">
+                        
+                        <div class="achievement-item" data-aos="fade-right">
+                            <div class="achievement-icon">🏆</div>
+                            <img src="Acivement_1.jpeg" alt="Hackathon" class="achievement-img" onerror="this.src='https://placehold.co/280x200/7c3aed/white?text=🏆+Hackathon+2024'">
+                            <div class="achievement-overlay">
+                                <span>View Details</span>
+                            </div>
+                            <p>As a photographer at Indus AI week 2026</p>
+                        </div>
+                        
+                        <div class="achievement-item" data-aos="fade-right" data-aos-delay="100">
+                            <div class="achievement-icon">📝</div>
+                            <img src="Achivement_2.jpeg" alt="Research" class="achievement-img" onerror="this.src='https://placehold.co/280x200/3b82f6/white?text=📝+Research+Poster'">
+                            <div class="achievement-overlay"><span>View Details</span></div>
+                            <p>Discussing on FYP 2023 Batch</p>
+                        </div>
+                        
+                        <div class="achievement-item" data-aos="fade-right" data-aos-delay="200">
+                            <div class="achievement-icon">💻</div>
+                            <img src="Achivement_3.jpeg" alt="Open Source" class="achievement-img" onerror="this.src='https://placehold.co/280x200/10b981/white?text=💻+Open+Source'">
+                            <div class="achievement-overlay"><span>View Details</span></div>
+                            <p>Huawei ICT Competition 25-2026</p>
+                        </div>
+                        
+                        <div class="achievement-item" data-aos="fade-right" data-aos-delay="300">
+                            <div class="achievement-icon">🔐</div>
+                            <img src="Achivement _4.jpeg" alt="CTF" class="achievement-img" onerror="this.src='https://placehold.co/280x200/ef4444/white?text=🔐+CTF+Finalist'">
+                            <div class="achievement-overlay"><span>View Details</span></div>
+                            <p>Attending plant-production event</p>
+                        </div>
+                        
+                        <div class="achievement-item" data-aos="fade-right" data-aos-delay="400">
+                            <div class="achievement-icon">🎓</div>
+                            <img src="Achievemnt_5.jpeg" alt="Merit Award" class="achievement-img" onerror="this.src='https://placehold.co/280x200/f59e0b/white?text=🎓+Merit+Award'">
+                            <div class="achievement-overlay"><span>View Details</span></div>
+                            <p>Lead photographer at Debate Society</p>
+                        </div>
+                        
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Professional Footer -->
+        <footer id="contact">
+            <div class="footer-waves">
+                <svg viewBox="0 0 1200 120" preserveAspectRatio="none">
+                    <path d="M0,64V120H1200V64C1100,80,1000,96,900,96C800,96,700,80,600,64C500,48,400,32,300,32C200,32,100,48,0,64Z" class="wave-fill"></path>
+                </svg>
+            </div>
+            <div class="footer-content">
+                <div class="container footer-container">
+                    <div class="footer-about" data-aos="fade-up">
+                        <h3>Amanullah <span>Rahu</span></h3>
+                        <p>Building secure and scalable web solutions. Passionate about cybersecurity and creating meaningful digital experiences.</p>
+                    </div>
+                    <div class="footer-links" data-aos="fade-up" data-aos-delay="100">
+                        <h4>Quick Links</h4>
+                        <ul>
+                            <li><a href="#home">Home</a></li>
+                            <li><a href="#skills">Skills</a></li>
+                            <li><a href="#certifications">Certifications</a></li>
+                            <li><a href="#achievements">Achievements</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-contact" data-aos="fade-up" data-aos-delay="200">
+                        <h4>Contact Info</h4>
+                        <p><i class="fab fa-whatsapp"></i> <a href="https://wa.me/923223212035" target="_blank">+92 322 3212035</a></p>
+                        <p><i class="fas fa-envelope"></i> <a href="mailto:rahuamanullah28@gmail.com">rahuamanullah28@gmail.com</a></p>
+                        <p><i class="fab fa-google"></i> rahuamanullah28@gmail.com</p>
+                    </div>
+                    <div class="footer-social" data-aos="fade-up" data-aos-delay="300">
+                        <h4>Follow Me</h4>
+                        <div class="social-footer-icons">
+                            <a href="https://www.linkedin.com/in/amanullah-rahu-1a2a083b0" target="_blank"><i class="fab fa-linkedin-in"></i></a>
+                            <a href="https://github.com/Ali-max-hub" target="_blank"><i class="fab fa-github"></i></a>
+                            <a href="https://www.facebook.com/share/1H7DGL3RPZ/" target="_blank"><i class="fab fa-facebook-f"></i></a>
+                            <a href="https://wa.me/923223212035" target="_blank"><i class="fab fa-whatsapp"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="footer-bottom">
+                    <div class="container">
+                        <p>&copy; 2025 Amanullah Rahu. All Rights Reserved. | Built with <i class="fas fa-heart"></i> for excellence</p>
+                    </div>
+                </div>
+            </div>
+        </footer>
+    </div>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
